@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Quick Tunnel
+Comment=Create and cycle per-user Cloudflare Quick Tunnels
+Icon=network-vpn-symbolic
+Exec=systemctl --user start cloudflared-quick-tunnel-indicator.service
+Terminal=false
+Categories=Network;
+StartupNotify=false
+NoDisplay=false
